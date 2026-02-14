@@ -1,0 +1,150 @@
+
+:root {
+    --primary-color: #19a004f1;
+    --bg-color: #030202; /* This is the new background color */
+    --text-main: hsl(0, 0%, 100%);
+    --text-muted: #ffffff;
+    --white: #541c72ce;
+    --github-black: #176b08;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #030202;
+    color: var(--text-main);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px 20px 20px;
+    background: linear-gradient(180deg, #86589ef5 0%, var(--bg-color) 100%);
+}
+
+.illustration img {
+    width: 220px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+.tagline {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.contact-info {
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin: 5px 0;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+.github-btn {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--github-black);
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.github-btn:hover {
+    transform: translateY(-3px);
+    background-color: #000;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.github-btn .icon {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.about {
+    text-align: center;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 50px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card-p {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+.card-p:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(78, 146, 0, 0.947);
+}
+
+.card-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.badge {
+    display: inline-block;
+    margin-top: 15px;
+    background: #eee;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    color: #555;
+}
+
