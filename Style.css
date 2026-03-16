@@ -1,7 +1,7 @@
 
 :root {
     --primary-color: #19a004f1;
-    --bg-color: #030202; /* This is the new background color */
+    --bg-color: #030202; 
     --text-main: hsl(0, 0%, 100%);
     --text-muted: #ffffff;
     --white: #541c72ce;
